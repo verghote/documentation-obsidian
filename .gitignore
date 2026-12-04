@@ -1,0 +1,11 @@
+# Fichiers de session et cache Obsidian
+.obsidian/workspace*
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+
+# Fichiers système et temporaires
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
